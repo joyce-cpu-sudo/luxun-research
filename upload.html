@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>发布研究 - 走进鲁迅</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">走进鲁迅</h1>
+            <nav class="nav">
+                <a href="index.html">研究广场</a>
+                <a href="upload.html" class="active">发布研究</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="upload-section">
+                <h2>发布研究成果</h2>
+                <p class="subtitle">作为小小历史学家，分享你的研究发现</p>
+
+                <form id="uploadForm" class="upload-form">
+                    <div class="form-group">
+                        <label>研究任务<span class="required">*</span></label>
+                        <div class="mission-select">
+                            <label class="mission-option" data-mission="mission-1">
+                                <input type="radio" name="mission" value="mission-1" required>
+                                <h5>任务一：知人论世</h5>
+                                <p>鲁迅生平与时代背景研究</p>
+                            </label>
+                            <label class="mission-option" data-mission="mission-2">
+                                <input type="radio" name="mission" value="mission-2">
+                                <h5>任务二：深入文本</h5>
+                                <p>精读作品，品味语言艺术</p>
+                            </label>
+                            <label class="mission-option" data-mission="mission-3">
+                                <input type="radio" name="mission" value="mission-3">
+                                <h5>任务三：比较阅读</h5>
+                                <p>对比不同作品的内在联系</p>
+                            </label>
+                            <label class="mission-option" data-mission="mission-4">
+                                <input type="radio" name="mission" value="mission-4">
+                                <h5>任务四：研究报告</h5>
+                                <p>撰写研究成果与学习心得</p>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="title">研究标题<span class="required">*</span></label>
+                        <input type="text" id="title" name="title" required placeholder="给你的研究起一个精彩的标题">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="author">研究者<span class="required">*</span></label>
+                        <input type="text" id="author" name="author" required placeholder="你的姓名">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="class">班级</label>
+                        <input type="text" id="class" name="class" placeholder="例如：六年级一班">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="content">研究内容<span class="required">*</span></label>
+                        <textarea id="content" name="content" required placeholder="在这里详细描述你的研究发现..." rows="14"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tags">关键词标签</label>
+                        <input type="text" id="tags" name="tags" placeholder="用逗号分隔，例如：少年闰土, 童年记忆, 朋友">
+                    </div>
+
+                    <div class="form-group">
+                        <label>研究图片/资料</label>
+                        <div class="media-upload">
+                            <div class="upload-tabs">
+                                <button type="button" class="upload-tab active" data-type="image">图片</button>
+                                <button type="button" class="upload-tab" data-type="video">视频</button>
+                                <button type="button" class="upload-tab" data-type="audio">音频</button>
+                            </div>
+                            <div class="upload-area">
+                                <input type="file" id="mediaInput" accept="image/*" multiple>
+                                <div class="upload-hint">
+                                    <span>点击或拖拽文件到此处上传</span>
+                                    <small>支持图片、视频、音频格式，最多10个文件</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="mediaPreview" class="media-preview"></div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary" onclick="window.location.href='index.html'">返回</button>
+                        <button type="submit" class="btn btn-seal">发布研究</button>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>走进鲁迅 · 小小历史学家研究平台 | 六年级语文第七单元</p>
+        </div>
+    </footer>
+
+    <script src="js/utils.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

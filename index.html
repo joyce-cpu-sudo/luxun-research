@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>走进鲁迅 - 小小历史学家研究平台</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">走进鲁迅</h1>
+            <nav class="nav">
+                <a href="index.html" class="active">研究广场</a>
+                <a href="upload.html">发布研究</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="hero">
+                <h2>小小历史学家研究平台</h2>
+                <p class="subtitle">六年级语文 · 第七单元学习成果展示</p>
+                <div class="quote">
+                    "希望本无所谓有，无所谓无的。这正如地上的路；其实地上本没有路，走的人多了，也便成了路。"<br>
+                    <span style="font-size:0.85rem;color:#888;">——鲁迅《故乡》</span>
+                </div>
+            </section>
+
+            <section class="mission-section">
+                <h3>研究任务</h3>
+                <div class="mission-cards">
+                    <div class="mission-card active" data-mission="mission-1">
+                        <div class="mission-num">一</div>
+                        <h4>知人论世</h4>
+                        <p>了解鲁迅生平<br>走进时代背景</p>
+                        <div class="count">已发布 <span class="mission-count" data-mission="mission-1">0</span> 篇</div>
+                    </div>
+                    <div class="mission-card" data-mission="mission-2">
+                        <div class="mission-num">二</div>
+                        <h4>深入文本</h4>
+                        <p>精读经典作品<br>品味语言艺术</p>
+                        <div class="count">已发布 <span class="mission-count" data-mission="mission-2">0</span> 篇</div>
+                    </div>
+                    <div class="mission-card" data-mission="mission-3">
+                        <div class="mission-num">三</div>
+                        <h4>比较阅读</h4>
+                        <p>对比不同作品<br>发现内在联系</p>
+                        <div class="count">已发布 <span class="mission-count" data-mission="mission-3">0</span> 篇</div>
+                    </div>
+                    <div class="mission-card" data-mission="mission-4">
+                        <div class="mission-num">四</div>
+                        <h4>研究报告</h4>
+                        <p>撰写研究成果<br>分享学习心得</p>
+                        <div class="count">已发布 <span class="mission-count" data-mission="mission-4">0</span> 篇</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="search-section">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="搜索研究内容、作者...">
+                    <button id="searchBtn">搜索</button>
+                </div>
+            </section>
+
+            <section class="articles-section">
+                <div class="articles-header">
+                    <h3>研究成果</h3>
+                    <span class="article-count">共 <span id="articleCount">0</span> 篇研究</span>
+                </div>
+                <div id="articlesList" class="articles-list">
+                    <!-- 文章卡片将通过JS动态渲染 -->
+                </div>
+                <div id="emptyState" class="empty-state" style="display:none;">
+                    <p>还没有研究成果</p>
+                    <p style="font-size:0.9rem;color:#999;">作为小小历史学家，来发布你的第一份研究吧！</p>
+                    <a href="upload.html" class="btn btn-seal">开始研究</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>走进鲁迅 · 小小历史学家研究平台 | 六年级语文第七单元</p>
+            <p style="margin-top:8px;font-size:0.8rem;">
+                <a href="javascript:void(0)" onclick="resetSampleData()" style="color:#999;text-decoration:underline;">重置示例文章</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/utils.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>研究详情 - 走进鲁迅</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">走进鲁迅</h1>
+            <nav class="nav">
+                <a href="index.html">研究广场</a>
+                <a href="upload.html">发布研究</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <article id="articleDetail" class="article-detail">
+                <!-- 文章详情将通过JS动态渲染 -->
+            </article>
+
+            <section id="commentsSection" class="comments-section">
+                <h3>交流讨论</h3>
+                <form id="commentForm" class="comment-form">
+                    <div class="form-group">
+                        <input type="text" id="commentAuthor" placeholder="你的称呼" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="commentContent" placeholder="写下你的想法或问题..." required rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-seal">发表评论</button>
+                </form>
+                <div id="commentsList" class="comments-list"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>走进鲁迅 · 小小历史学家研究平台 | 六年级语文第七单元</p>
+        </div>
+    </footer>
+
+    <script src="js/utils.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
